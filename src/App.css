@@ -1,0 +1,21 @@
+.App{
+  text-align: center;
+ font-family: roboto;
+}
+
+p{
+  color: blueviolet;
+  font-size: x-large;
+  font-weight: 400;
+}
+#icare{
+  color: chocolate;
+  font-weight: 900;
+}
+
+.privacy-light{
+  width: 80%; height: 100%; border-radius: 21px 21px 0 0;
+}
+
+
+
