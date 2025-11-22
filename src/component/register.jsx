@@ -47,7 +47,7 @@ export default function RegisterPage() {
                     type="email"
                     className="form-control"
                     id="exampleInputEmail1"
-                    aria-describedby="emailHelp"
+                    aria-describedby="emailHelp" placeholder="Enter Your Email here"
                   />
                   <div id="emailHelp" className="form-text">
                     We'll never share your email with anyone else.
@@ -58,7 +58,7 @@ export default function RegisterPage() {
                   <input
                     type="checkbox"
                     className="form-check-input"
-                    id="exampleCheck1"
+                    id="exampleCheck1" 
                   />
                   <label className="form-check-label" htmlFor="exampleCheck1">
                     Check me out
